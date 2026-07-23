@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+projects/backups/
+projects/smart_ac_user_project_v12.json
+exports/
+logs/*.json
+*.tmp
